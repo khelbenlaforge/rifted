@@ -9,7 +9,7 @@ introduced: null
 secret: false
 state: alive
 created: 2026-03-16T04:22
-updated: 2026-10-01T18:16:01
+updated: 2026-11-28T03:12:48
 ---
 
 # Istar Silverlock
@@ -64,6 +64,9 @@ Deity::
 When the five newcomers arrived, Istar saw both a burden and an opportunity. He took [[Jonathan Jordan]] as his personal apprentice, testing him with a mission to steal a gold coin from [[Elmindaria L'Thorian]]—a test Jonathan passed with the help of the entire party's elaborate diversions. Istar negotiated the party's deployment to [[Sunhold]], establishing terms of 1 sp per person per day, guild housing, official peacekeeping charter, supplies, and training.
 
 - **[[Jonathan Jordan]]**—His apprentice; training him in roguish arts and guild operations
+
+## Session 8 Update (The JULYs)
+- [[Petra Hale]] told the party that the vice guildmaster, Istar Silverlock, had got the Rifted out of [[Crystal City]] quickly and quietly, after at least a couple of the councillors had meant to lock them down.
 
 ## Character Sheet
 

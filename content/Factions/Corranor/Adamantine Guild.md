@@ -7,7 +7,7 @@ campaign: Rifted
 introduced: null
 secret: false
 created: 2026-03-16T04:25
-updated: 2026-11-23T23:00:29
+updated: 2026-11-28T03:12:48
 ---
 
 # Adamantine Guild
@@ -97,6 +97,11 @@ The guild's crest, a scroll, a gauntlet, and a coin, is stamped directly into th
 - Petra explained the crest: the scroll of Oghma, the gauntlet of Helm and the coin of Waukeen, standing for the right to grow, to be safe and to learn.
 - She said the Guild are not the militia or the city's soldiers but mercenaries, paid for their work and sponsored by the Council; ranks run brass, iron, mithril and adamantine, and her own gauntlet is silver mithril.
 - Most of the Tallhouse's staff were out at sea, leaving Petra alone with the paperwork. The Guild pays the party a silver a day and a gold at the end of the week, and has promised to take in every Rifted who breaks no law. The Tallhouse is shielded against eavesdropping.
+
+## Session 8 Update (The JULYs)
+- [[Petra Hale]] reported that [[Crystal City]] had been emptied of Rifted: the vice guildmaster, [[Istar Silverlock]], had got them out of the city quickly and quietly after at least a couple of the councillors had meant to lock them down. Word from the other branches reaches the [[The Exodus/00_My Notes/Locations/Aenath/Corranor/Coldford|Coldford]] branch through Crystal City.
+- [[Quentin Ashby]] fixed his eyes on [[Ruairí]]'s Guild bracer at the [[Tallyrows]] and remarked that he had not known the Guild took its helpers from the Tallyrows; Ruairí said he had found work through the Guild and was not sure he was truly affiliated.
+- [[Zinnia Brooke]] asked what the Guild wanted with her when she saw [[Odette Langford]]'s Guild bracer. The Aerie and the Guild got on well, so [[Kai]] could ask for a bird if he needed one.
 
 ## Session 4 Update (The Understudies)
 

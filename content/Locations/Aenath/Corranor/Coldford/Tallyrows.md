@@ -8,7 +8,7 @@ campaign: Rifted
 introduced: 2026-10-24
 secret: false
 created: 2026-11-12T22:00:00
-updated: 2026-11-23T06:39:23
+updated: 2026-11-28T03:12:48
 ---
 # Tallyrows
 
@@ -46,3 +46,8 @@ Coldford's dockside district, where the Manifest Houses keep their intake desks 
 - The Tallyrows were shut for the night. [[Hobb Abbe]]'s platform was under a tarpaulin, and a couple of people were still packing up.
 - A red check mark was on the table at [[Marl Dunning]]'s stall. [[Kai]]'s boot trail began in front of it and turned toward the [[Old Bearded Man]].
 - [[Ruairí]] said hello to the storekeepers as they packed up. Later, in the [[Old Bearded Man]], a group of Tallyrows foremen hailed him as "the hero of the Tallyrows".
+
+## Session 8 Update (The JULYs)
+- A very well dressed man in a very showy hat came to [[Marl Dunning]]'s counter; [[Ruairí]] pulled his attention away with Minor Illusion. See the [[Quentin Ashby]] and Marl Dunning notes.
+- Ruairí's Detect Magic: the leg of Marl's counter with the red chalk ticks glowed with enchantment; each tick glowed (one fresh, some half rubbed away, a few old scraps faint); Marl himself did not.
+- The lane behind the Tallyrows runs straight to the back doors of the [[Backrows]] building [[Kai]] pointed out through the spyglass.

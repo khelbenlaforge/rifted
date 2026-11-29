@@ -7,7 +7,7 @@ campaign: Rifted
 introduced: 2026-10-24
 secret: false
 state: alive
-updated: 2026-11-23T06:30:13
+updated: 2026-11-28T03:12:48
 created: 2026-11-10T15:11:29
 ---
 > [!infobox|right wikipedia]+
@@ -52,5 +52,14 @@ Deity:: Unknown
 - [[Ruairí]] knew the man in the good hat had come by the stall in the morning.
 - [[Odette Langford]] feared they were on a clock with Marl's memory loss; left uncured for too long, the loss becomes permanent. [[Sister Margaret]] needed him brought to her.
 - Ruairí thought of waiting for the hat man to pass before bringing Marl to the temple.
+
+## Session 8 Update (The JULYs)
+- At the [[Tallyrows]], a very well dressed man in a very showy hat leaned over his counter and looked him in the eye; Marl told the man that young people needed their distractions when the man remarked on [[Deffra]]'s empty stool.
+- The man in the hat had handed him the manifest of goods for his House (reagents and furs), which looked ordinary.
+- When [[Ruairí]] arrived, asked whether he had come to fetch Deffra. Said Deffra was a bright girl who helped with his accounts and did not think she would want to be a tallyman when she grew up.
+- The man in the hat told him, "I hope everything is in order, and I will see you on the morrow," as he left.
+- Ruairí's Detect Magic showed the leg of his counter with the red chalk ticks glowing with enchantment, and Marl himself did not glow. Each tick glowed; one was fresh, some were half rubbed away, and a few old scraps glowed faintly. Rubbing a tick with a shoe dimmed it, and a tick rubbed out completely stopped glowing. Detect Magic could say the magic was enchantment but not which spell.
+- Accepted Ruairí's invitation to dinner at [[The Tallhouse|the Tallhouse]] out of gratitude (Ruairí said only that Deffra was doing so well) and offered to bring smoked and salted fish from his stall free of charge.
+- Came along to the fish market after Ruairí's Persuasion of 22, and took Ruairí to a cold store with a magical freezer, where he loaded a long rack of back ribs and two big fish like sea bass into a basket; he had said he doubted they would find anything good at this time of year. Would not carry the basket back to the Tallhouse; saw through Ruairí's attempt to talk him into it, said strapping young men could handle it, and went back to his stall.
 
 

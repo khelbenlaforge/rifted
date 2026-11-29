@@ -7,7 +7,7 @@ campaign: Rifted
 introduced: 2026-09-19
 secret: false
 state: alive
-updated: 2026-11-12T22:10:00
+updated: 2026-11-28T03:12:48
 created: 2026-09-27T03:31:26
 ---
 
@@ -38,5 +38,8 @@ Deity::
 - She described him as slender, clean-shaven and tanned, with deep bright violet eyes, always walking alone.
 - She said she did not find him suspicious and thought he would tire of Coldford in three or four days.
 - Odette's Detect Magic found a residual enchantment on Tamsin, not aimed at her, that encourages people to feel all is well.
+
+## Session 8 Update (The JULYs)
+- [[Odette Langford]] went looking for her on the afternoon of 9 Nightal, tracked her down without trouble, and would have to think of what to tell her.
 
 

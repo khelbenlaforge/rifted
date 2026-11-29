@@ -6,7 +6,7 @@ tags:
 - location/city
 campaign: Rifted
 introduced: 2026-06-25
-updated: 2026-11-23T06:31:13
+updated: 2026-11-28T03:30:35
 secret: false
 created: 2026-06-25T00:00
 ---
@@ -37,7 +37,7 @@ Generated with [Watabou's Medieval Fantasy City Generator](https://watabou.githu
 
 Style options: tinted districts, weathered hip roofs, trees and forests, alleys shown, no generator pins.
 
-Pins: a. the Landgate (southwest gate), b. the Tallyrows (dockside), c. the harbor and Coldmist, d. [[The Tallhouse]], e. the Aerie (near the gates), f. the [[Temple of Selûne]] (next to the Tallhouse), g. the unnamed castle, h. [[Hobb Abbe]]'s bell platform, i. [[Marl Dunning]]'s stall (near the far end of the Tallyrows' row of about twenty counters), j. Fogbell Pier, k. the Slack Room, l. the Gull Steps fish market, m. the slip yard and ferry stairs, n. the Old Streets, o. the Lamp Stair, p. the Wash Court, q. [[Hester Crane]]'s bakery (one lane below the Lamp Stair), r. the [[Old Bearded Man]] pub (behind the Tallyrows, toward the back roads), s. the temple of [[Kelemvor]], t. the temple of [[Lathander]] (both near the Temple of Selûne, in the faith district). Where a place sits inside its district is approximate. The Slack Room and the slip yard are the loosest: Session 4 says only that they lay "further down" than Fogbell Pier, the fish market and the ferry stairs, which could mean further down the stairs onto the dry slope or further along the harbor, and one pin covers both the slip yard and the ferry stairs.
+Pins: a. the Landgate (southwest gate), b. the Tallyrows (dockside), c. the harbor and Coldmist, d. [[The Tallhouse]], e. the Aerie (near the gates), f. the [[Temple of Selûne]] (next to the Tallhouse), g. the unnamed castle, h. [[Hobb Abbe]]'s bell platform, i. [[Marl Dunning]]'s stall (near the far end of the Tallyrows' row of about twenty counters), j. Fogbell Pier, k. the Slack Room, l. the Gull Steps fish market, m. the slip yard and ferry stairs, n. the Old Streets, o. the Lamp Stair, p. the Wash Court, q. [[Hester Crane]]'s bakery (one lane below the Lamp Stair), r. the [[Old Bearded Man]] pub (behind the Tallyrows, toward the back roads), s. the temple of [[Kelemvor]], t. the temple of [[Lathander]] (both near the Temple of Selûne, in the faith district), u. Quentin's inn (a building on the central square's pub-side edge, about 130 m from the Old Bearded Man on the map's scale; Quentin Ashby told Odette its name in Session 7 and it was not kept). Where a place sits inside its district is approximate. The Slack Room and the slip yard are the loosest: Session 4 says only that they lay "further down" than Fogbell Pier, the fish market and the ferry stairs, which could mean further down the stairs onto the dry slope or further along the harbor, and one pin covers both the slip yard and the ferry stairs.
 
 The walled enclosure on the harbor side is the unnamed castle [[Torun]] pointed out among the poor lanes of the Old Streets. On this map those lanes run from the Tallhouse side across the middle of town to it. Places mentioned in play but never placed, such as Edric Prewitt's rooms and the Widow's Orchard, stay off the map until play establishes where they stand. Places that exist only in session prep get pinned once played and added to this note.
 
@@ -114,5 +114,11 @@ The JULYs' first real visit to Coldford landed on the 1st of Nightal, Year 222 P
 - That night the fog sat so low that lantern light carried perhaps ten feet. A lamplighter told the party to walk beneath his lamps and follow them, and said that on nights when the fog settled this low, people disappeared.
 - As [[Odette Langford]] and [[Ruairí]] crossed the central square, some of the guards recognised the pair as Guild people and greeted them. At the crossing beyond it, the unlit lanes began to the left and the lamps ran toward the [[Tallyrows]].
 - On [[Kai]]'s walk, the harbour was dry, with boats on wooden cradles along a steep slope; below it was a drop with no bottom, off the side of the continent.
+
+## Session 8 Update (The JULYs)
+- [[Hook Lane]] in the [[Old Streets]] holds six or seven tiefling households, as far as [[Zinnia Brooke]] remembered; the temple opened a daytime side chapel for children and elders.
+- [[Ursel Haig]] of Kelemvor's temple patrols part of Hook Lane at night and the Moon Dancers walk it by day. Ursel said the city was pretty clean of undead, with some caravan paladins away scanning for undead and a sweep outside the walls probably waiting until the new year had passed.
+- The fish market's terraced stone steps run down toward what should have been water. Nothing fresh was on offer, only a small auction of fish kept in ice or salt, and a cold store with a magical freezer. Cats had been going missing where there should be plenty. People complained that landfall was late and the fish were running out, and some feared merchants would not come to trade if it got much later. Someone had heard a very strange bell the night before, about the time the two men walked off north; the market talked of a ghost bell that rang now and then.
+- [[Crystal City]] had been emptied of Rifted ([[Petra Hale]]'s report); see [[Adamantine Guild]].
 
 

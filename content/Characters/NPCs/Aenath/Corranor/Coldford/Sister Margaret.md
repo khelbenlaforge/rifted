@@ -7,7 +7,7 @@ campaign: Rifted
 introduced: 2026-10-24
 secret: false
 created: 2026-10-25T15:45:00
-updated: 2026-11-23T06:30:16
+updated: 2026-11-28T03:28:54
 state: alive
 ---
 > [!infobox|right wikipedia]+
@@ -52,3 +52,10 @@ Deity:: [[The Exodus/00_My Notes/Pantheon/Selûne|Selûne]]
 ## Session 7 Update (The JULYs)
 - Margaret needed [[Marl Dunning|Marl]] brought to her because of the memory loss.
 - She had said she would start that day looking for the more isolated tieflings in the city.
+
+## Session 8 Update (The JULYs)
+- Had earlier given [[Odette Langford]] [[Moon Token|moon tokens]]: small silver crescents the size of a thumbnail. Tieflings and other minorities who trusted Selûne's temple would open doors to Odette or any of her friends who showed one. Warned Odette not to lose them, since a stolen token could be used to impersonate one of the temple's people.
+- Around midday, when Odette put the idea of a daycare to her, was at her usual place, praying. Had already sent word to some of the other clerics. Said the paladins of [[Kelemvor]] and some of the other temples already knew what was going on and would watch the tieflings in the city. Agreed with Odette that the danger covered more than six or seven households: many families in the city with children and elders could be taken.
+- Started rounding up sisters, brothers and monks and opened a side chapel in the [[Temple of Selûne]] (a colder room that smelled of melted wax, with a smaller statue of Selûne with her palms open and a row of candles), with blankets, prayer books, food and a place to rest for the children and the old. The families were expected in the afternoon.
+- Said children needed something to do or they would wander off, and that she would think of something to give them.
+- Will be at the dinner for [[Marl Dunning]]; asked whether Marl had agreed to come, and Odette did not know yet.

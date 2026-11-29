@@ -7,7 +7,7 @@ campaign: Rifted
 introduced: 2026-09-18
 secret: false
 state: alive
-updated: 2026-11-23T06:30:32
+updated: 2026-11-28T03:17:58
 created: 2026-09-18T13:43:56
 ---
 
@@ -85,6 +85,7 @@ Ruairí's pact runs on the same trick as his body: nothing about him stays where
 - Session 6 (7 to 8 Nightal, Year 222 PA) - He had won his seat behind the old bell-keeper [[Hobb Abbe]] at the Tallyrows by sheer ingenuity. He came up out of the sewers filthy, still a gnome and trailed by the rat, and [[Petra Hale]] shut the door behind him. After a bath he told her what he had overheard, and named the [[Backrows]] as the building's quarter. On 8 Nightal he watched [[Marl Dunning]] at the Tallyrows, got him talking with a natural 20, and learned of Marl's memory loss, the chalk marks, and his daughter [[Deffra]]. His Detect Magic found memory alteration and suggestion cast more than once in that place; by his own read the magic there was two or three days old, about when the man in the hat arrived. He did not tell Marl. He arranged for Deffra to spend afternoons at [[The Tallhouse]]. At the temple he told [[Sister Margaret]] of the memory alteration, and she asked that Marl be brought to her, and he sensed that the timeline mattered. His Arcane Artist feat lets him give an ally Heroic Inspiration once a day when he casts an Illusion spell, Minor Illusion included, and he sent an illusory rat past Odette to give her one. He planned the night at the [[Old Bearded Man]] and rolled a 22 on Investigation.
 
 - Session 7 (8 to 9 Nightal, Year 222 PA) - Held the sending stone for the night; cast Invisibility on [[Kai]] and Minor Illusion on [[Odette Langford]]. In the pub, Tallyrows foremen hailed him as "the hero of the [[Tallyrows]]". He sent Odette a Message asking whether the man had anyone else with him, and after an Insight 19 guessed there was a problem with the crossbow man. He played the drunk and his Deception convinced the workers at his table, and he pretended to pass out and sent Odette a Message to get out. Then he got up to join the quarrel. Four hits landed on him for 19 damage, and Performance 16 sold the knockout; he and his drinking companions, about six people and one black cat, were thrown out, while the two guards stayed inside. In the morning he considered Find Familiar for scouting and a changeling's copy of a guard or Quentin.
+- Session 8 (9 Nightal, Year 222 PA) - Wanted a familiar to wait at [[The Tallhouse|the Tallhouse]] in case his rat came, but lacked the components. At the [[Tallyrows]] watched the man in the good hat lean over [[Marl Dunning]]'s counter; gave [[Deffra]] Heroic Inspiration through Arcane Artist, and with Minor Illusion (Performance 15, with advantage) called the man's name in [[Odette Langford]]'s voice from a direction away from Deffra; the man answered "Lady Odette". Detect Magic showed the red chalk ticks on Marl's counter glowing with enchantment, and Marl himself clear; invited Marl to dinner, giving only that Deffra was doing so well. At the fish market (Persuasion 22 to bring Marl; Perception 24) heard cats were going missing, landfall was late and a very strange bell had rung the night before, about the time the two men walked off north; tried and failed to talk Marl into carrying the basket back, and carried it himself.
 
 ## Relationships
 

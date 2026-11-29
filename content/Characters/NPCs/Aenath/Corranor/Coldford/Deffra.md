@@ -7,7 +7,7 @@ campaign: Rifted
 introduced: 2026-11-10
 secret: false
 state: alive
-updated: 2026-11-23T06:30:13
+updated: 2026-11-28T03:12:48
 created: 2026-11-11T17:00:00
 ---
 > [!infobox|right wikipedia]+
@@ -45,3 +45,9 @@ Deity:: Unknown
 - Her stool behind the ledger desk stood empty on the evening of 8 Nightal.
 - She would come to the [[The Tallhouse|Tallhouse]] around lunch every day, and in the mornings she was with her father.
 - [[Ruairí]] had asked her to listen in and remember what passed between her father and the man in the hat.
+
+## Session 8 Update (The JULYs)
+- In the morning her stool behind the [[The Tallhouse]] ledger desk was empty, with a page in her pile folded down at the corner.
+- At the [[Tallyrows]] she sat on her second stool with her slate helping [[Marl Dunning]] write. Stood up, excited, to go to the Tallhouse for her second job; the man in the hat remarked on her empty stool. She waved at [[Ruairí]].
+- Ruairí gave her Heroic Inspiration through his Arcane Artist feat.
+- That afternoon was working in a corner of the Tallhouse common room.

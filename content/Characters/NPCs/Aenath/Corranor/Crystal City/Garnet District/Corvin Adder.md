@@ -8,7 +8,7 @@ campaign: Rifted
 introduced: 2026-07-27
 secret: false
 state: alive
-updated: 2026-11-13T00:55:59
+updated: 2026-11-28T03:12:48
 created: 2026-07-20T17:27:22
 ---
 
@@ -82,4 +82,7 @@ Corvin is [[Tavia Orn]]'s actual superior and the Inner Circle seat controlling 
 - His name came up in [[The Exodus/00_My Notes/Locations/Aenath/Corranor/Coldford|Coldford]], where [[Ruairí]] overheard two men speak of word from him in Crystal City about procuring tiefling and aasimar blood, to begin the next day with isolated tieflings and aasimar in Coldford.
 - This was the first time the JULYs heard his name, and none of them has met him.
 - It was said in the same talk that if Corvin had his head screwed on straight they could come into a lot of money.
+
+## Session 8 Update (The JULYs)
+- [[Petra Hale]] said that once word came back from [[Crystal City]] she hoped to tell the party more about Corvin Adder.
 

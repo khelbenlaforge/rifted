@@ -8,7 +8,7 @@ tags:
 campaign: Rifted
 introduced: 2026-09-19
 secret: false
-updated: 2026-11-23T06:31:24
+updated: 2026-11-28T03:12:48
 created: 2026-11-10T15:11:29
 ---
 # The Tallhouse
@@ -35,3 +35,9 @@ The [[Adamantine Guild]]'s Coldford branch, run by [[Petra Hale]]: a common room
 ## Session 7 Update (The JULYs)
 - In the common room, [[Petra Hale]] and the party planned the visit to the [[Old Bearded Man]]. They left, returned after the night, debriefed Petra and took a long rest.
 - On the morning of 9 Nightal, they planned around the day's loose ends, including [[Deffra]], [[Marl Dunning|Marl]]'s memory, the more isolated tieflings and possible scouting.
+
+## Session 8 Update (The JULYs)
+- On the morning of 9 Nightal the common room smelled of lamp oil, wet wool and burnt toast. [[Petra Hale]] had not slept.
+- The day's plan was dinner at the Tallhouse to bring [[Marl Dunning]] and [[Sister Margaret]] together; Petra said she would like to be there if one of the high clerics of Selûne's temple came to dine, and asked for a cook. [[Odette Langford]] said sure.
+- [[Ruairí]] wanted a familiar to wait there in case his rat came, but did not yet have the spell components.
+- In the afternoon the party was in the common room with [[Deffra]] working in the corner and Petra sitting with them; no rat had come.

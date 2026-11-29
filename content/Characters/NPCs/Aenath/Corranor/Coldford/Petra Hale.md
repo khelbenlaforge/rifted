@@ -9,7 +9,7 @@ introduced: null
 secret: false
 state: alive
 created: 2026-09-19T00:00:00
-updated: 2026-11-23T06:31:24
+updated: 2026-11-28T03:17:58
 ---
 
 # Petra Hale
@@ -100,6 +100,17 @@ Escort and freight-security work before the desk, the same trade [[Rhona Voss]] 
 - At the debrief, Odette gave her the name Quentin Ashby. Petra did not know it and said she would check with her [[Crystal City]] contacts. She said there were about seven [[The Manifest Houses|Manifest Houses]], the main power in the city, each dealing in different things, and would do some research the next day.
 - Odette said she had a meeting arranged with him in two days. Petra told her to be careful and have a way out; when Odette asked for a second sending stone, Petra said such stones were very rare.
 - Petra looked at Ruairí's bloody face when they returned and said she did not want to know, only that all three were back safe.
+
+## Session 8 Update (The JULYs)
+- Had not slept. Said the party had given her more the night before than the first seven days together.
+- Had sent what a sending stone could carry to [[Crystal City]] that morning about [[Quentin Ashby]]; the Houses do not answer before noon, and she suggested the party ask her again at the afternoon bell. No news of Layla.
+- Word from the other branches reaches her through Crystal City, so news usually arrives a little late. Reported that Crystal City had been emptied of Rifted: at least a couple of the councillors had meant to lock them down, after the shadow creatures and the attacks in the city on the night of the Feast of the Moon, when a high priest was taken; one of the seven had tried to blame the Rifted; and the vice guildmaster, [[Istar Silverlock]], had got them out of the city quickly and quietly.
+- Said they had apparently left for the same reason the party was investigating, and that they probably had a lead, though nobody knew what it was. Had heard nothing from the group in Westward; Stormberg seemed to be running into political trouble. Nearly every Rifted out there was now trying to learn who was smuggling tiefling and aasimar blood.
+- When [[Ruairí]] asked whether his rat had come, said it had not; she still could not quite believe there was a rat, and had not smelled anything bad yet. Held up the sending stone and said she would tell him at once if it came; she was not going to spend a sending stone on rubbish, but would save its message for the rat if he wanted.
+- Told about [[Marl Dunning]]: said altering a man's memory was not simple, and asked whether they were sure the man wore only two studs and who had seen them. Took the talk of suggestion in stride but was troubled by the rest. Kept her theories to herself because she prefers facts. Hoped to tell the party more about [[Corvin Adder]] once word came back from Crystal City. Asked them to settle who would carry the sending stone.
+- Asked [[Kai]] to mark the cellar and the gate that never opens on her map, and asked him pointedly about the two men who had gone up the harbour. As far as she knew there were no landings north of the harbour. Offered to follow if they needed backup but had no hands to spare yet; perhaps in the afternoon, once [[Deffra]] came in and she could pass work to her, she could back them up.
+- Said she would like to be at [[The Tallhouse|the Tallhouse]] if one of the high clerics of Selûne's temple came to dine, though not all of the party needed to be there. Asked if anyone wanted to cook; [[Odette Langford]] said sure.
+- That afternoon sat with the party in the common room while Deffra worked in the corner; no rat had come.
 
 ## D&D 5e Stat Block
 

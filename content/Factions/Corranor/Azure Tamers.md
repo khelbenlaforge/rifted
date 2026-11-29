@@ -7,7 +7,7 @@ tags:
 campaign: Rifted
 introduced: 2026-06-20
 secret: false
-updated: 2026-11-22T15:55:17
+updated: 2026-11-28T03:12:48
 created: 2026-06-20T00:00
 ---
 
@@ -87,6 +87,11 @@ She's carried more than riders, too: on that same Session 30 road trip, surplus 
 - Coldford's Aerie is a tall plastered tower near the gates, eleven stories of ladders and platforms with no fog inside; about seven griffins sit on the first landing and two were out circling the city; a greater griffin there is named Tiffy.
 - [[Torun]], a ranger in leathers with a longbow, explained that each pier has a bell and ships steer by sound; the Aerie keeps one bird aloft at a time as a lookout in case a sea monster comes in at landfall; he said he would take [[Kai]] on if Petra sent word.
 - An old, partly blind eagle named Leartha broods her eggs on the Coldford Aerie's top landing. She is a second eagle, separate from [[Bertha]] of the Westward Aerie.
+
+## Session 8 Update (The JULYs)
+- Aerie, as [[Kai]] found it: the hand-crank lift was working; the top landing had bare planks behind a low rail, Tiffy lay along it, Leartha slept above it in the fog, and a brass spyglass hung from the rail on a cord.
+- [[Torun]] said most of the other Tamers were out on patrol, so only about three birds were in sight.
+- The Aerie and the [[Adamantine Guild]] got on well, so Kai could ask for a bird if he needed one. A griffin in daylight would be obvious to everyone; at night the fog would help, but the wind off its wings could still be heard by anyone listening well.
 
 ## Session 8 Update (The AUGs)
 - Per [[Tavian Wick|Tavian]], the [[Westward]] Aerie has at most seven griffins and a roc, enough for fourteen to twenty-one passengers; per [[Dessa Kestrel|Dessa]], the Rangers raise griffins and great birds to carry people across the continent.

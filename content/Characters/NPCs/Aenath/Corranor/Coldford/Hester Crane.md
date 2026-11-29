@@ -1,13 +1,13 @@
 ---
 title: Hester Crane
-aliases:
+aliases: null
 tags:
 - npc
 campaign: Rifted
 introduced: 2026-10-24
 secret: false
 created: 2026-10-25T15:45:00
-updated: 2026-11-12T22:10:00
+updated: 2026-11-28T06:26:46
 state: alive
 ---
 > [!infobox|right wikipedia]+
@@ -44,3 +44,6 @@ Deity:: Unknown
 
 ## Session 6 Update (The JULYs)
 - On 8 Nightal [[Odette Langford]] asked to carry bread to [[House Colwyn]]; Hester said no, kindly, saying Odette was doing good work at the ovens and did not need to be a delivery girl.
+
+## Session 8 Update (The JULYs)
+- Her bakery stands at the corner of [[Hook Lane]], where the traffic is heavy ([[Zinnia Brooke]] to [[Odette Langford]]); that puts the lane in the [[Old Streets]].
