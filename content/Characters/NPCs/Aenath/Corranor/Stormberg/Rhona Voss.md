@@ -7,7 +7,7 @@ campaign: Rifted
 introduced: 2026-08-22
 secret: false
 state: alive
-updated: 2026-11-23T23:08:39
+updated: 2026-12-09T19:05:58
 created: 2026-08-24T17:22:42
 ---
 
@@ -33,7 +33,7 @@ Deity::
 
 ## Description
 
-Mid-forties, built like someone who spent years hauling gear through tight, dark spaces and never quite stopped. Missing two fingers off her left hand: an old Blind Reaches injury she won't explain unless asked twice. Under stress she talks in manifest-speak. She counts things out loud. Reaches for ledger phrasing before plain speech, the way another person might switch languages without noticing they'd done it.
+Mid-forties, built like someone who spent years hauling gear through tight, dark spaces and never quite stopped. Her hair is cropped and grey, and her fingers are stained with ink (spoken at the table in Session 11, confirmed by the DM 2026-12-09). Missing two fingers off her left hand: an old Blind Reaches injury she won't explain unless asked twice. Under stress she talks in manifest-speak. She counts things out loud. Reaches for ledger phrasing before plain speech, the way another person might switch languages without noticing they'd done it.
 
 ## Personality
 

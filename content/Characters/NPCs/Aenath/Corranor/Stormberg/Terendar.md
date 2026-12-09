@@ -7,13 +7,13 @@ campaign: Rifted
 introduced: 2026-11-19
 secret: false
 state: alive
-updated: 2026-11-23T23:08:37
+updated: 2026-12-09T19:11:07
 created: 2026-11-23T16:42:21
 ---
 > [!infobox]
 > # Terendar
 
-Tall elf who serves as seneschal to [[Zarantha Verenthal]]. He looks about thirty, though he is at least two hundred years old, and his long right ear is pierced from tip to base with twisted wool and gold ornaments. He speaks politely and without warmth.
+Tall elf who serves as seneschal to [[Zarantha Verenthal]]. He looks about thirty, and his long right ear is pierced from tip to base with twisted wool and gold ornaments. He speaks politely and without warmth.
 
 ---
 Race:: Elf
@@ -33,3 +33,5 @@ Deity:: Unknown
 - He said the soldiers and investigators had left about two hours ago, and that their lady wanted to know what had happened. It was only an inspection, since the House's soldiers were good in a fight but were not sorcerers. Workers had been hurt, and then word came that the stretch was safe.
 - Asked about [[Yenna Marrow]], he said she was retired now, and that she and her late husband were legends in the Guild who had saved many workers on the Wall. He turned to [[Rhona Voss]] and said she had been in the same party as Yenna, and Rhona agreed. His eyes sparkled when he talked about Yenna, and he said that if time allowed he would like to taste her broth.
 - 15 Nightal, noon: he and [[Jarr]] followed Zarantha into the [[Hall of Gray Stone]] in livery.
+
+

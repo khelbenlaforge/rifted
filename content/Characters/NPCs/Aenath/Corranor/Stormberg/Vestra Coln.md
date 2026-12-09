@@ -8,19 +8,23 @@ introduced: 2026-09-27
 secret: false
 state: alive
 created: 2026-10-01T05:00:00
-updated: 2026-11-23T23:08:38
+updated: 2026-12-09T19:11:08
 ---
 > [!infobox|right wikipedia]+
 > # Vestra Coln
 > ###### Quick Reference
 > | | |
 > | ---- | --- |
-> | Race | Unknown |
+> | Race | Tiefling |
 > | Class | Unknown |
 > | Location | [[Stormberg]] |
 > | Affiliation | [[Magocracy of Corranor]] |
 
 Magister Vestra Coln, the Magocracy's representative in Stormberg; Rhona Voss expects her to be hands-off by policy and reserved at the meeting on the 14th or 15th of Nightal.
+
+## Description
+
+A thin, elegant tiefling who wears glasses and carries her own quill and inkwell. Her horns are sleek and streamlined and barely change the shape of her head. Her skin is a warm, light grey, and her eyes are the color of steel. In the Hall of Gray Stone she was quiet and solemn, with an intense presence.
 
 ## Personality
 
@@ -35,7 +39,7 @@ The council's representative in Stormberg, standing in for the [[Magocracy of Co
 Sits across from the party at the meeting (on the 14th or 15th of Nightal, to be fixed at the table) beside [[Zarantha Verenthal]] of [[House Verenthal]]: the council's eyes on the Wall.
 
 ---
-Race:: Unknown
+Race:: Tiefling
 Subrace:: Unknown
 Pronouns:: she/her
 Class:: Unknown
