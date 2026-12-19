@@ -10,7 +10,7 @@ introduced: null
 secret: false
 state: alive
 created: 2026-03-16T04:22
-updated: 2026-11-18T17:49:06
+updated: 2026-12-19T19:30:32
 ---
 
 # Luks Borg
@@ -63,7 +63,6 @@ He travelled with the party aboard the [[Vanny Faire]] to establish the Guild's 
 ## Session 32 Update (The Door Kickers)
 
 - Received a 25-word Sending from [[Min Ji-ah]] saying the party had been attacked by a Lavalith, north of Crystal City.
-- The reply said the Lavaliths keep to themselves.
 
 ## Character Sheet
 

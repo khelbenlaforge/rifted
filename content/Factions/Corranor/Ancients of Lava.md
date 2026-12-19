@@ -7,7 +7,7 @@ tags:
 campaign: Rifted
 introduced: 2026-06-20
 secret: false
-updated: 2026-11-18T17:49:06
+updated: 2026-12-19T19:30:33
 created: 2026-06-20T00:00
 ---
 
@@ -40,8 +40,8 @@ This history was learned by [[Keith Poe]] (The Understudies) through the [[Iron 
 ## Session 32 Update (The Door Kickers)
 
 - The dead druid killed at dawn on 7 Nightal was a Lavalith; the body matched what [[Ember]] had told the party, that some Lavaliths tattoo a flame on the underarm as a point of pride for the work they did to stabilize the world during the cataclysm.
-- [[Min Ji-ah]] sent a Sending to [[Luks Borg]] about the Lavalith attack; the reply said the Lavaliths keep to themselves and that even the Grove knew little more.
-- [[Ember]] is with the Lavaliths and could not be reached by message because she was underground.
+- [[Min Ji-ah]] sent a Sending to [[Luks Borg]] about the Lavalith attack. What the party could piece together was thin: the Lavaliths keep to themselves, and even the Grove knows little more.
+- [[Ember]] is with the Lavaliths and could not be reached by message.
 - Two more druids, with four wolves, ambushed the party at a colourless clearing north of the Road; nothing in play yet ties them to the Ancients.
 
 

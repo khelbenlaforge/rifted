@@ -7,7 +7,7 @@ campaign: Rifted
 date: 2026-11-13
 secret: false
 created: 2026-11-18T16:50:00
-updated: 2026-11-18T23:59:09
+updated: 2026-12-19T19:30:31
 ---
 
 # Session 32 - A Place With No Colour
@@ -24,11 +24,11 @@ updated: 2026-11-18T23:59:09
 
 The sun came up slowly. It was winter, frost lay on everything, and the party's breath hung in the air a beat too long. The forest around the kill-site was still flattened and frozen. The tang of blood had faded but not gone.
 
-Before play began, the DM adjusted one thing from the last session. When Erky turned away from the dead druid, he took Regius, Shen and Sadiah with him, and all four left together. That left four of them, with the belt in Nanuk's hands and the pull toward [[Silvanus]] still steady and warm in his chest, north and a little west.
+Before play began, the DM adjusted one thing from the last session. When Erky turned away from the dead druid, he took Regius, Shen and Sadiah with him, and all four left together. That left four of them, with the belt in Nanuk's hands and the pull toward [[Silvanus]] still steady and warm in his chest, north and a little west. It also came out that the life force Nanuk had touched through the fir felt more familiar to him than the spirituality of his own tribe.
 
 Ten paces off, the dead man lay where he had fallen. The gold had gone from his eyes. His right hand, the one that had run like lava, had cooled to something dark and glassy, almost obsidian, with frost ringed around it. Gray dust still sat in the creases of his face. The cord on the belt still carried an owl's hooked beak, a set of claws and a pair of deer antlers.
 
-The party wanted a long rest. The DM was plain about it: they had only just fought, so resting meant waiting for night, and in winter night comes early. Eight hours were theirs if they wanted them. The rangers read the signs and the DM spelled out the rest. Herds had been driven south by starving predators, and one man could not have done that. There were more of them.
+The party wanted a long rest. The DM was plain about it: they had only just fought, so resting meant waiting for night, and in winter night comes early. Eight hours were theirs if they wanted them. Asked whether they needed to hurry, they learned that Silvanus's essence was ebbing, but he would not die within the next day or so, or even a week or two. Others might be out there tracking them, so they would have to watch out. The rangers read the signs and the DM spelled out the rest. Herds had been driven south by starving predators, and one man could not have done that. There were more of them.
 
 They hid the cart, the horses, Bella and themselves in the tree line. A Survival check of 31 was enough, and the DM asked for no stealth roll. Predators would not willingly walk into an owlbear's territory, and nothing else was likely to either.
 
@@ -48,7 +48,7 @@ The party woke from the long rest in the middle of the night. The DM asked for a
 
 Gill held the stone he had taken from the Sacred Sea, and it pulled along the groundwater toward one specific direction, also northwest.
 
-Someone flew up on Bella for a bird's-eye look and, on a 29, saw two things that did not belong. One was a column of smoke that was no campfire. It was brimstone. The other was a font of pure life energy, shooting up like a geyser from inside the trees, about a mile from the first. He also saw the owlbear's spirit, still drifting over the forest as mist.
+[[Nanuk]] flew up on Bella for a bird's-eye look and, on a 29, saw two things that did not belong. One was a column of smoke that was no campfire. It was brimstone. The other was a font of pure life energy, shooting up like a geyser from inside the trees, about a mile from the first. He also saw the owlbear's spirit, still drifting over the forest as mist.
 
 From all of it the DM could place five of the eight pings: a font of life, a column of brimstone, a place where energy was being sucked into nothing, a strong pull of elemental water, and the ethereal one. None of the five matched the five threads. Each time slot, a night or a morning or an afternoon, would allow one site, and hunting for a ping they had not found would cost a slot too.
 
@@ -58,13 +58,13 @@ They chose the ethereal one first. It was the closest thing they had to planar t
 
 Following the direction of the pings and about an hour on foot, they came upon a hollow with a pool in it. The wind was gone. No animal called. A light snowfall had followed them in until the moment they entered, and then everything stood still. The black water had not a ripple, a perfect circle of frost ringed it, and their voices went flat and died unless they stood within five feet of each other. The last leaf of a tree that was losing its leaves hung in the air where it had been falling.
 
-It was about 70 feet from the tree line to the pool, and the pool was 10 feet across. Detect Magic read nothing until they were within 30 feet of the water. Gill walked in and stopped about 20 feet short. His Arcana check of 23 told him what the water was: a gate, a way into another plane. The stillness was being forced on this one spot, like the vacuum behind a car moving fast.
+It was about 70 feet from the tree line to the pool, and the pool was 10 feet across. Detect Magic read nothing until they were within 30 feet of the water. Gill walked in and stopped about 20 feet short. His Arcana check of 23 told him what the water was: a gate, a way into another plane. He remembered [[Tidecaller Marin Deepcurrent|Marin]] telling him that all the elemental planes are linked to the Ethereal, a roiling mass of pure energy. The stillness was being forced on this one spot, like the vacuum behind a car moving fast.
 
 They tested it carefully. A stone thrown in broke the surface and vanished with no ripple. The water was black and reflective, like an obsidian mirror. An arrow tied to a rope went in, and the rope went slack. When the party pulled, the arrow came back suddenly heavy and almost flew into the face of whoever held the rope. It was still a perfectly good arrow. Inukshuk lost his sense of direction as soon as he came near.
 
 Min Ji-ah's Arcana check of 21 gave the lesson from her Academy days. The Ethereal Plane is raw primordial energy that can become fire, water, life or entropy, the stuff the elements are made from. It is a kind of reflection of this world, and it touches the Material Plane, which is why Misty Step can slip through it and come out again. It is not exactly dangerous, but it is almost unnavigable: sense of direction, sound and space all go. Nothing about it said it would lead them to Silvanus.
 
-Terra offered to go in. They tied a rope to her, agreed to pull her out after five seconds, and she went in face first. She felt the air pulled from her lungs and slid in fast, into fog moving at hurricane speed. When her last foot crossed, she froze in place, pulled back and drawn forward at once, and as far as she could tell she was paralyzed. The rope went slack on the outside. The strength rolls to haul her out failed. Terra rolled Perception, then switched to Religion with the same roll. The result, a 20, told her what she needed to know: to cast Misty Step and ease her way out. She did, and she reappeared on the outside, unhurt. The rope stayed inside. Had she not managed it, the DM said, she would have spent about four hours clawing out.
+Terra offered to go in. They tied a rope to her, agreed to pull her out after five seconds, and she went in face first. She felt the air pulled from her lungs and slid in fast, into fog moving at hurricane speed. When her last foot crossed, she froze in place, pulled back and drawn forward at once, and as far as she could tell she was paralyzed. The rope went slack on the outside. The strength rolls to haul her out failed. Terra rolled Perception, then switched to Religion with the same roll. The result, a 20, told her what she needed to know: to cast Misty Step and ease her way out. She did, and she reappeared on the outside, unhurt, and the party could pull their rope back out. Had she not managed it, the DM said, she would have spent about four hours clawing out.
 
 ### The Camp, Again
 
@@ -74,15 +74,15 @@ An Insight check of 28 brought a sudden sense of hatred, the residue of someone'
 
 The dead druid had been propped upright against the fir, set there with care, as if someone had brushed him off and leaned him against the trunk. An Investigation check of 17 turned up nothing else done to him: no trap, no tracking device. Whoever it was had done it respectfully, almost lovingly, and had not buried him. The party decided to take the body with them anyway.
 
-The five threads on the cord had moved. Two now pointed northeast, one northwest and two back toward the road, and one of those five ran exactly where the footprints went. Min Ji-ah sent a message with her Sending Stone to [[Luks Borg]], in 25 words: the party had been attacked by a Lavalith, north of Crystal City. The answer, such as it was, said the Lavaliths keep to themselves and that even the Grove knew little more. Ember was with them and could not be reached by message, because she was underground. An Investigation check, with advantage, found that the black pool had erased the party's own traces, so whoever had come to the camp had guessed.
+The five threads on the cord had moved. Two now pointed northeast, one northwest and two back toward the road, and one of those five ran exactly where the footprints went. Min Ji-ah sent a message with her Sending Stone to [[Luks Borg]], in 25 words: the party had been attacked by a Lavalith, north of Crystal City. What the party could piece together was thin: the Lavaliths keep to themselves, and even the Grove knew little more. Ember was with them and could not be reached by message. An Investigation check, with advantage, found that the black pool had erased the party's own traces, so whoever had come to the camp had guessed.
 
-They weighed calling Erky. There were only four of them, and the druid they had killed had needed eight, with Erky, to bring down, and then only because a chimera had tied up most of them. They decided to go on and see for themselves, and nobody pressed the glyph. Pass without Trace would have helped, but neither ranger had it prepared, so they ran a group Stealth check, and the median was 16.
+They weighed calling Erky, with only four of them left. They decided to go on and see for themselves, and held off on the glyph for now. Pass without Trace would have helped, but neither ranger had it prepared, so they ran a group Stealth check, and the median was 16.
 
 ### A Place With No Colour
 
 They went on to the place where energy was being swallowed. The way was easier than the way to the pool, with fewer trees and enough light from the waning moon. As they came near, they saw a ring of trees with white bark around a clearing that didn't feel like a clearing.
 
-One Perception roll of 12 saw an ordinary forest. A Nature check, also a 12, gave more: birch is not that white. Detect Magic showed blanket energy: entropy, the opposite of life. It was not rot. It was an absence of substance, and the party could taste it. Inside the ring the trees were bare, with no crowns, their roots broken off mid-way, and everything was ashen and colourless. It was 60 or 70 feet from the edge to the middle.
+One Perception roll of 12 saw an ordinary forest. A Nature check, also a 12, gave more: birch is not that white. Detect Magic showed a blanket of necromantic energy, not a spell anyone had cast there. The rangers knew it for entropy, the opposite of life. It was not rot. It was an absence of substance, and the party could taste it. Inside the ring the trees were bare, with no crowns, their roots broken off mid-way, and everything was ashen and colourless. It was 60 or 70 feet from the edge to the middle.
 
 Min Ji-ah sent a branch in on her Mage Hand. At 30 feet it was gray, and it came back brown. She failed an Intelligence save with a 12 and felt irritated beyond reason: the place was devoid of meaning, as if the rest of the world were a poem and this were a page where the words had been scrubbed out. It had no mechanical effect, and it touched only her.
 
@@ -94,7 +94,7 @@ Nobody rolled above a 10 for initiative. Before anyone could act, a hiss came ac
 
 Terra tried Animal Handling on the wolves and rolled a natural 20. Two of them did not become friends, but they hesitated. She flew up a tree. Nanuk told the wolves they were being misled and used as weapons. He rolled a 16, which was not enough, but Terra's 20 held. The voice came again: "It's an interesting place, ain't it? What place has no colour? Why are you here?"
 
-Min Ji-ah's Chromatic Orb in poison hit the wolf nearest Gill for 16, and she Misty Stepped behind cover. She wanted to use the whistle and the body in the cart, but it takes a minute to cast. Gill raised his Spirit Guardians as fish with teeth, 15 feet around him. Across the clearing a Fog Cloud 20 feet wide bloomed, and the party lost sight of the two druids. One wolf died to Gill's Spirit Guardians with no scream, only a sense of something dissipating.
+Min Ji-ah's Chromatic Orb in poison hit the wolf nearest Gill for 16, and she Misty Stepped behind cover. She wanted to use the whistle and the body in the cart, but it takes a minute to cast. Only then did they remember the glyph. Nanuk called Erky through it. The call reached him, and he did not come. Gill raised his Spirit Guardians as fish with teeth, 15 feet around him. Across the clearing a Fog Cloud 20 feet wide bloomed, and the party lost sight of the two druids. One wolf died to Gill's Spirit Guardians with no scream, only a sense of something dissipating.
 
 Then one of the druids walked out from behind a tree in the open, called "Ahoy, friends," stepped to stand behind the wolves and compelled them in a guttural, hissing voice. He brought down a column of lightning on all four of them. Everyone took 12, and Terra and Nanuk used Absorb Elements to gain resistance. Both wolves in front missed.
 
@@ -106,13 +106,15 @@ The other druid kept just outside Gill's Spirit Guardians, close enough to have 
 
 ### Out of Initiative
 
+"Brother," one druid said to the other, "you want to tell Zadok?"
+
 On his turn the druid who had hidden in the fog looked Nanuk over and called to his partner that there was a Silvanus person in the house. He cast Tree Stride. A parting attack caught him as he moved, for 16 damage, and he vanished into a tree. Nanuk had put his Hunter's Mark on one of the druids, and through it he could feel one of them, about 500 feet away.
 
 Min Ji-ah, furious, fireballed the other druid from 150 feet for 15. Gill dashed forward to bring his Spirit Guardians down on him. The druid looked around and said, "I was just beginning to have fun."
 
 He did what no wolf had dared. He walked toward the centre of the clearing on purpose, taking two opportunity attacks, 17 and 15 damage, on the way. The colour drained out of his face and body and he winced, but he went on, and he turned and said, "Zadok's gonna say hi soon." Then he found a tree that was barely alive, stepped into it with Tree Stride and was gone.
 
-The druid who had cast Tree Stride was still in the clearing. Terra's Entangling Strike restrained him on a failed Strength save. He spent his action to break free with a Strength check of 18, kept his concentration on Tree Stride, and stepped into a tree. Everyone was out of initiative, and both druids were gone.
+The druid who had cast Tree Stride was still in the clearing. Terra's Ensnaring Strike restrained him on a failed Strength save. He spent his action to break free with a Strength check of 18, kept his concentration on Tree Stride, and stepped into a tree. Everyone was out of initiative, and both druids were gone.
 
 After the fight the DM named the druid who had cast the fog and hidden behind the tree while the other stood in the open: Sweeper, the one who had swept their tracks.
 
@@ -127,7 +129,8 @@ After the fight the DM named the druid who had cast the fog and hidden behind th
 - **Still open:**
   - Five of the eight pings are placed, and none matches the five threads.
   - Who set the body against the fir.
-  - Where Erky went.
+  - Where Erky went, and why he did not come when called.
+  - Whether the five threads mean five druids, as the party now reckons. Nobody has confirmed it.
   - What the glass hand is tethered to.
 
 ## Related

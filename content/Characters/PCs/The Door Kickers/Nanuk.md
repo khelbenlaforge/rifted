@@ -8,7 +8,7 @@ introduced: null
 secret: false
 state: alive
 created: 2026-05-15T19:59
-updated: 2026-11-18T17:49:06
+updated: 2026-12-19T19:30:34
 ---
 
 # Nanuk
@@ -268,6 +268,9 @@ He woke sure it wasn't a dream. Nobody at the table needed convincing — the gr
 
 ## Session 32
 
+- The life force he had touched through the fir felt more familiar to him than the spirituality of his own tribe.
+- Flew up on Bella and saw the brimstone smoke, the column of life energy and the owlbear's spirit.
+- Called [[Erky]] through the glyph mid-fight; the call reached him and he did not come.
 - Used Speech of Beast and Leaf on the wolves, telling them they were being misled and used as weapons; his roll of 16 was not enough.
 - Kept the dodge beside a tree with [[Inukshuk]].
 - Used Absorb Elements against the lightning and killed a wolf with a 16-damage arrow.

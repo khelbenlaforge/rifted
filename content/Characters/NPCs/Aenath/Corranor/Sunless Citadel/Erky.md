@@ -10,7 +10,7 @@ introduced: null
 secret: false
 state: alive
 created: 2026-03-16T16:01
-updated: 2026-11-18T17:49:06
+updated: 2026-12-19T19:30:32
 ---
 
 # Erky
@@ -99,5 +99,6 @@ Erky is being supervised and escorted by [[Luks Borg]] after the guildmaster rev
 ## Session 32 Update (The Door Kickers)
 
 - When he left the dead druid at the start of Session 32 he took [[Regius]], [[Shen]] and [[Sadiah Ispahani|Sadiah]] with him; the four are away from the party.
-- The four PCs who stayed weighed pressing the glyph on [[Nanuk]] before the colourless clearing and went on without calling him.
+- The four PCs who stayed weighed pressing the glyph on [[Nanuk]] before the colourless clearing and held off.
+- Mid-fight at the clearing [[Nanuk]] called him through the glyph. The call reached him and he did not come.
 

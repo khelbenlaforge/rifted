@@ -8,7 +8,7 @@ campaign: Rifted
 introduced: 2026-09-15
 secret: false
 created: 2026-09-26T15:13:43
-updated: 2026-11-18T17:49:06
+updated: 2026-12-19T19:30:32
 ---
 
 # Ethereal Plane
@@ -29,7 +29,8 @@ The plane that short-range transit magic actually reaches. [[Veyris Thantorn]]'s
 
 - The party found a gate to the Ethereal Plane: a black pool 10 feet across in a silent hollow, about 70 feet from the tree line, ringed by a perfect circle of frost; sound dies beyond 5 feet; a leaf hung in the air mid-fall; Detect Magic reads only within 30 feet.
 - A stone thrown in vanished with no ripple; an arrow on a rope went slack and came back heavy.
-- [[Terra]] went in on a rope, froze in fog moving at hurricane speed, and freed herself by casting Misty Step; the rope stayed inside.
+- [[Terra]] went in on a rope, froze in fog moving at hurricane speed, and freed herself by casting Misty Step; the party could pull the rope back out.
+- [[Gill Bates|Gill]] recalled [[Tidecaller Marin Deepcurrent|Marin]] saying that all the elemental planes are linked to the Ethereal, a roiling mass of pure energy.
 - [[Min Ji-ah]] (Arcana 21): it is raw primordial energy that becomes fire, water, life or entropy; it touches the Material Plane, which is why Misty Step slips through it; it is almost unnavigable because direction, sound and space are lost.
 - Without Misty Step, escape would have taken about four hours of clawing.
 - Nothing about it pointed to the grove of [[Silvanus]].

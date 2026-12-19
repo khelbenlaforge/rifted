@@ -9,7 +9,7 @@ introduced: null
 secret: false
 state: alive
 created: 2026-03-16T04:21
-updated: 2026-11-18T17:49:06
+updated: 2026-12-19T19:30:34
 ---
 
 # Gill Bates
@@ -290,7 +290,7 @@ Gill visited the [[Cyric]] shrine in the [[Diamond District]], which was lonely 
 
 ## Session 32
 
-- Rolled Arcana 23 at the black pool and read it as a gate to another plane.
+- Rolled Arcana 23 at the black pool and read it as a gate to another plane, remembering [[Tidecaller Marin Deepcurrent|Marin]]'s word that all the elemental planes are linked to the Ethereal.
 - The stone he took from the Sacred Sea pulled along the groundwater toward the northwest.
 - Raised Spirit Guardians as fish with teeth (15 feet), which killed a wolf, and dashed forward to bring them down on a druid.
 - Struck a druid for 19.

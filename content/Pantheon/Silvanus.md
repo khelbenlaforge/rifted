@@ -9,7 +9,7 @@ campaign: Rifted
 introduced: null
 secret: false
 created: 2026-03-16T04:31
-updated: 2026-10-23T11:59:15
+updated: 2026-12-19T19:30:33
 ---
 
 # Silvanus
@@ -65,6 +65,10 @@ Silvanus is revered by druids, nature wardens, and those who dwell in the deep w
 - Silvanus told Nanuk that the moment he closes off his energy, the life force of the world stops.
 - Silvanus told Nanuk he hoped Nanuk would take to heart that souls' life force also fuels the world and that the gods have lost their connection to souls, and not spread it unless absolutely necessary.
 - When Nanuk asked what the barrier protects them from, Silvanus answered with a single word, "Punisher," and the link cut. Who or what that is remains unexplained.
+
+## Session 32 Update (The Door Kickers)
+
+- The party learned that Silvanus's essence is ebbing, but he will not die within the next day or so, or even a week or two.
 
 ## Session 28 Update (The Door Kickers)
 

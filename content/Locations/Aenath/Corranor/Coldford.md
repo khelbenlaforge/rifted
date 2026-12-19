@@ -6,7 +6,7 @@ tags:
 - location/city
 campaign: Rifted
 introduced: 2026-06-25
-updated: 2026-11-28T03:30:35
+updated: 2026-12-10T23:27:18
 secret: false
 created: 2026-06-25T00:00
 ---
