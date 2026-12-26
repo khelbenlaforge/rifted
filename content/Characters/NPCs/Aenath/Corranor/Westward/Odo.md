@@ -8,7 +8,7 @@ introduced: 2026-10-23
 secret: false
 state: alive
 created: 2026-10-24T00:00:00
-updated: 2026-10-25T13:04:20
+updated: 2026-12-26T17:25:00
 ---
 
 > [!infobox]
@@ -39,5 +39,8 @@ Affiliation:: [[Azure Tamers]]
 - Declared [[Gregory Yang]] a new best friend after Gregory offered to make rope and other useful things for the short-handed Aerie.
 - Offered to pay [[Gregory Yang]] to come by once a week or once every two weeks for maintenance.
 - Talked shop with [[Gregory Yang]], who asked him about the [[Ether Scryer's Academy|Academy]].
+
+## Session 10 Update (The AUGs)
+- [[Sumida Makoto|Makoto]] visited the Aerie, met him at the winch and came away on good terms with the Tamers.
 
 

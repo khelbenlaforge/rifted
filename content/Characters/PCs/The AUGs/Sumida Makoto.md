@@ -10,7 +10,7 @@ introduced: 2026-11-14
 secret: false
 state: alive
 created: 2026-11-14T09:46:52
-updated: 2026-11-23T00:12:00
+updated: 2026-12-26T18:30:00
 ---
 
 # Sumida Makoto
@@ -70,6 +70,8 @@ He carries [[黒衣の竿]]. At Level 3 it grants four abilities: Follow-Through
 **Session 8—10 Nightal, Year 222 PA:** Arrived at the Guild with the others and was healed. His room was a cottage-style Japanese room with a hearth. Came out of his room a little after the others and found his tattoos gone except one strange mark he had never seen; [[Dessa Kestrel|Dessa]] had never seen it and could not explain it; it appeared to be unique to him. Asked Dessa to elaborate on the magocracy and why the Guild needs money; said he was technically a bard, and Dessa offered to take him to a tavern that night. At the [[The Deep Index|Deep Index]] asked how [[Tavian Wick|Tavian]]'s filing system works and offered to try; at [[Cinderstay]] asked why the Guild sends people down the shaft.
 
 **Session 9—10 Nightal, Year 222 PA:** Said curiosity was his reason. Slipped and fell during the climb, taking 18 bludgeoning damage and left on 2 HP. Went through the first rooms; his Investigation (18) in the wheel room showed that levers there chose which gate the mechanism worked. Cast thunderwave at the automaton, which also caught [[Tobias Atticus Rockefeller|Beau]] and [[Mike Kanbei|Mike]] (8 damage each), and went invisible.
+
+**Session 10—10–11 Nightal, Year 222 PA:** Stayed topside during the second descent and afterwards regretted following two strangers into a dungeon at all. Set a pot of coffee on [[Dessa Kestrel|Dessa]]'s counter, wondered whether the continent might be a boat, and cast Invisibility on [[Mike Kanbei|Mike]]. Was hired to play at [[The Empty Stool]] for 1 gp 2 sp for each tenday. Visited the [[Azure Tamers]], met [[Odo]], [[Pell]] and [[Bertha]], and came away on good terms with them. Listened while playing for talk of [[The Claret]] moving their headquarters, heard nothing and took a level of exhaustion that clears only after ten days. Wants leather armour.
 
 ## Relationships
 

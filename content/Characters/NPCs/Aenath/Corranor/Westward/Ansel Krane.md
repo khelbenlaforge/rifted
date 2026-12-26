@@ -7,7 +7,7 @@ campaign: Rifted
 introduced: 2026-10-24
 secret: false
 created: 2026-10-25T14:30:00
-updated: 2026-11-23T00:12:00
+updated: 2026-12-26T17:45:00
 state: alive
 ---
 > [!infobox|right wikipedia]+
@@ -47,3 +47,7 @@ Deity:: Unknown
 - Told the party the forge exhaled about once an hour (his furnace brightened, then a surge of heat followed up the shaft and along the passages). Agreed to tug the rope to warn those below before each exhale.
 - Looked over Gregory's work at the bench and was pleased with it.
 - Looked over the three who climbed out hurt, with a lot of explaining ahead of them.
+
+## Session 10 Update (The AUGs)
+- Called the party insane when Mike and Gregory came back up from the second descent, urged them to call for backup, with [[Dessa Kestrel|Dessa]] just across town, then told them to go back and rest.
+- Dessa put at least half the blame on him for not blocking the shaft, walked to [[Cinderstay]] and punched him.

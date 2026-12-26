@@ -8,7 +8,7 @@ campaign: Rifted
 introduced: 2026-09-30
 secret: false
 created: 2026-11-22T20:00:00
-updated: 2026-11-22T22:00:00
+updated: 2026-12-26T17:25:00
 ---
 # Slagrow
 
@@ -48,3 +48,6 @@ Status:: active
 
 - The party walked in from the Deep Index. [[Tobias Atticus Rockefeller|Beau]] fell at least three times on the slag.
 - At [[Cinderstay]], the party saw [[Ansel Krane]]'s forge, which burns with no fuel, and the shaft at the back.
+
+## Session 10 Update (The AUGs)
+- During the blizzard the snow in Slagrow had melted from the heat underneath.

@@ -8,7 +8,7 @@ introduced: 2026-10-23
 secret: false
 state: alive
 created: 2026-10-24T00:00:00
-updated: 2026-11-22T15:55:16
+updated: 2026-12-26T17:25:00
 ---
 
 > [!infobox]
@@ -35,5 +35,8 @@ Affiliation:: [[Azure Tamers]]
 - Sits over two or three huge eggs on the second landing.
 - Beat her wings to lift the warm air under [[Rismawati Bayu|Risma]] after Risma failed her second glide attempt.
 - Carried [[Pell]] beside [[Rismawati Bayu|Risma]] when [[Rismawati Bayu|Risma]] flew off with the Tamers.
+
+## Session 10 Update (The AUGs)
+- [[Sumida Makoto|Makoto]] saw her at the top of the Aerie and was introduced.
 
 

@@ -8,7 +8,7 @@ campaign: Rifted
 introduced: 2026-09-23
 secret: false
 created: 2026-11-22T20:00:00
-updated: 2026-11-22T21:40:00
+updated: 2026-12-26T17:25:00
 ---
 # The Cliffwatch
 
@@ -46,5 +46,9 @@ The [[Adamantine Guild]]'s Westward branch is a tall house of pale plaster on th
 - [[Mike Kanbei|Mike]], [[Gregory Yang|Gregory]], [[Tobias Atticus Rockefeller|Beau]] and [[Sumida Makoto|Makoto]] carried [[Teira]] here, and Dessa had a pallet set out for her. Dessa fed and healed the four of them in the front room, and they took a short rest.
 - At the end of the corridor Dessa opened a black oval into the pocket dimension, a round space in a field of stars with a floating table and six doors. Beau and Makoto took the last two doors, and everyone took a long rest.
 - The next morning Dessa was up at six or seven, writing at the counter. Mike, Gregory and Beau ate breakfast at the floating table.
+
+## Session 10 Update (The AUGs)
+- [[Dessa Kestrel]] began insulating the lighthouse for winter, working alone with many of the other Guild members still away.
+- A blizzard blew on 11 Nightal. Dessa took winter coats from a storeroom for the party.
 
 

@@ -7,7 +7,7 @@ tags:
 campaign: Rifted
 introduced: 2026-06-20
 secret: false
-updated: 2026-11-28T03:12:48
+updated: 2026-12-26T17:25:00
 created: 2026-06-20T00:00
 ---
 
@@ -95,5 +95,8 @@ She's carried more than riders, too: on that same Session 30 road trip, surplus 
 
 ## Session 8 Update (The AUGs)
 - Per [[Tavian Wick|Tavian]], the [[Westward]] Aerie has at most seven griffins and a roc, enough for fourteen to twenty-one passengers; per [[Dessa Kestrel|Dessa]], the Rangers raise griffins and great birds to carry people across the continent.
+
+## Session 10 Update (The AUGs)
+- [[Sumida Makoto|Makoto]] visited the [[Westward]] Aerie, met [[Odo]] and [[Pell]], saw about seven griffins and [[Bertha]], and learned that the Tamers are rangers and druids who provide transport across Corranor, there being no teleportation.
 
 

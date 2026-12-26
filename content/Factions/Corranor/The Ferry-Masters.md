@@ -6,7 +6,7 @@ tags:
 campaign: Rifted
 introduced: 2026-09-25
 secret: false
-updated: 2026-11-22T16:10:00
+updated: 2026-12-26T17:25:00
 created: 2026-09-25T21:59:57
 ---
 
@@ -32,5 +32,8 @@ Headquarters:: [[Westward]]
 
 ## Session 8 Update (The AUGs)
 - Per [[Dessa Kestrel|Dessa]], control trade and the carriage of ore from the mining towns across the strait.
+
+## Session 10 Update (The AUGs)
+- Jasper's Ferry Masters is one of many ferry-master businesses, at the Ferry Quays. [[Tobias Atticus Rockefeller|Beau]] took simple inventory and accounting work there through [[Devindra]].
 
 

@@ -8,7 +8,7 @@ introduced: 2026-08-26
 secret: false
 state: alive
 created: 2026-08-25T15:54:04
-updated: 2026-11-23T00:12:00
+updated: 2026-12-26T17:55:00
 ---
 
 # Mike Kanbei
@@ -62,6 +62,8 @@ Mike fights in short, deliberate strokes, the same economy he once brought to a 
 **Session 8—10 Nightal, Year 222 PA:** Carried [[Teira]] to the Guild with the others. Showed [[Dessa Kestrel|Dessa]] the two [[The Claret|Claret]] studs and asked how the ranks work. Went through the black oval into the pocket rooms; his room was a Japanese room with cherry blossoms and wooden flooring. Next morning went to the [[The Deep Index|Deep Index]] to see [[Tavian Wick|Tavian]] and brought [[Tobias Atticus Rockefeller|Beau]] and [[Sumida Makoto|Makoto]]. Asked Tavian for a direct sending stone to the [[Director of Antiquities]], saying he would tell what they know to no one else. Wanted to explore the [[The Old Forge|Old Forge]] shaft; said he would not go down without information, and that the schematics might show the traps. Lost a little over two days at the [[The Keel|Keel]].
 
 **Session 9—10 Nightal, Year 222 PA:** Wanted to know whether ruins lay below and did not want to wait for a proper expedition. Went down the shaft first (Athletics 17). Turned a cog in the low hall (Athletics 17; it sprang back) and read the chalk-tick box as a rough estimate of when something happened (Insight 18). In the wheel room he and [[Tobias Atticus Rockefeller|Beau]] turned the wheel; [[Sumida Makoto|Makoto]]'s thunderwave caught him as well as the automaton. He ran with Step of the Wind and cast Darkness over the automaton, used Deflect Attacks against its blow (he could not deflect the fire in it), disengaged, dashed through a door and shut it. He guessed that opening a door woke the warden and said that next time they should shut every door behind them.
+
+**Session 10—10–11 Nightal, Year 222 PA:** Went back down the [[The Old Forge|Old Forge]] with [[Gregory Yang|Gregory]] to restore the fire's timing. In his room he found this world freeing: in his old life he had been a quiet manga artist, boxed in for years, though part of him still hung back. Sat quietly while the others apologised. Told [[Dessa Kestrel|Dessa]] he could read the script and drew the seventh panel from memory, which led her to read it as the forge and [[The Keel]]. The party told her too of a storage-like room where he had seen two wardens rise and had run straight out. Slipped after her into the blizzard without a coat, came back shivering, took a coat and [[Sumida Makoto|Makoto]]'s Invisibility and trailed Dessa and Gregory to [[Cinderstay]] unseen.
 
 ## Relationships
 

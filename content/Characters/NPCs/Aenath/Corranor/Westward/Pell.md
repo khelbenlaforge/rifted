@@ -8,7 +8,7 @@ introduced: 2026-10-23
 secret: false
 state: alive
 created: 2026-10-24T00:00:00
-updated: 2026-10-25T13:08:52
+updated: 2026-12-26T17:25:00
 ---
 
 > [!infobox]
@@ -41,5 +41,8 @@ Affiliation:: [[Azure Tamers]]
 - Took [[Rismawati Bayu|Risma]] to the Aerie's second landing to learn to glide, and held [[Rismawati Bayu|Risma]]'s hand out over the tower's eastern side, where heat from lava pockets rises, and then its western side, where ocean wind blows in.
 - Was surprised when [[Rismawati Bayu|Risma]], concentrating on the great spike in the middle of the continent, found her spectacles settling onto her face.
 - Rode [[Bertha]] beside [[Rismawati Bayu|Risma]] when [[Rismawati Bayu|Risma]] flew off with the Tamers.
+
+## Session 10 Update (The AUGs)
+- [[Sumida Makoto|Makoto]] met her on the visit to the Aerie and came away on good terms with the Tamers.
 
 

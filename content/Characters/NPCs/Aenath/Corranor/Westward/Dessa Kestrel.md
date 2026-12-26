@@ -8,7 +8,7 @@ campaign: Rifted
 introduced: 2026-09-23
 secret: false
 state: alive
-updated: 2026-11-23T22:52:21
+updated: 2026-12-26T17:45:00
 created: 2026-09-23T18:28:40
 ---
 
@@ -76,6 +76,16 @@ Dessa spent a decade reading other branches' books before Westward ever had a br
 ## Session 09 Update (The AUGs)
 - Not present this session. Over a sending stone the party asked [[Gregory Yang|Gregory]] to go to her and find out who the Old Forge's warden is. He said he would ask and in the end stayed at the rope, so she has not been asked.
 - The party may bring her the panel text ([[The Old Forge Panels]]) and a case for a larger expedition.
+
+## Session 10 Update (The AUGs)
+- Healed [[Mike Kanbei|Mike]], [[Gregory Yang|Gregory]], [[Tobias Atticus Rockefeller|Beau]] and [[Sumida Makoto|Makoto]] when they came back from [[The Old Forge]], while angry with them.
+- Saw through the claim that [[Ansel Krane]] knew nothing of the descent, and said that after being lied to she did not know whether she could trust them. Persuasion and Deception against her are now harder.
+- Said, in tears, that the last time there were deaths she had seven people down there. The next morning she said that on her own first expedition she stayed further back to heal as the team went in, did not see what happened, and lost two of them in a room past the tablets.
+- Read back the panel words Beau wrote out (Beau and Mike said they could read them) and wrote about fifteen copies very fast.
+- From Mike's drawing of the last panel, judged the upper shape to be the forge and the lower, unfinished one to be [[The Keel]], so the two may connect; she does not know where.
+- Offered to go down the Keel with the party in about three days, believing it takes time and does not kill; only [[Ruan Myrt Zaltana|Ruan]] disappeared there, and nobody knows whether she died. Estimated about seven to eight days before the continent drops back into the ocean.
+- Pointed to [[Corran's Spike]] and said moving the continent even an inch would take more power than everyone there combined.
+- Walked through a blizzard to [[Cinderstay]] and punched Ansel. She has not learned that Gregory helped persuade him.
 
 ## D&D 5e Stat Block
 

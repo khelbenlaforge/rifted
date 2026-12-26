@@ -8,7 +8,7 @@ campaign: Rifted
 introduced: 2026-09-23
 secret: false
 created: 2026-09-22T04:30:00
-updated: 2026-11-22T20:20:00
+updated: 2026-12-26T17:41:51
 ---
 
 # Westward
@@ -110,6 +110,10 @@ That's the noise the AUGs walked into first, delivered to the Cliffwatch's door 
 
 ## Session 8 Update (The AUGs)
 - A forging town with two ancient sites, the [[The Old Forge|Old Forge]] under Slagrow and the [[The Keel|Keel]]; the Guild house is the white lighthouse at the harbour cliff; the [[The Deep Index|Deep Index]] stands beside the river; the Aerie has at most seven griffins and a roc; the river is 25 to 30 metres wide, mud-brick houses on one side and fitted carved stone on the other.
-- Slagrow is hot, with cooled slag in rivulets; frost melts to steam. There is no live entertainment but there are taverns. [[Sunhold]]'s ore is carried across the strait and keeps Slagrow's forges busy.
+- Slagrow is hot, with cooled slag in rivulets; frost melts to steam. There are taverns. [[Sunhold]]'s ore is carried across the strait and keeps Slagrow's forges busy.
+
+## Session 10 Update (The AUGs)
+- A blizzard on 11 Nightal shut most market shops. The Ferry Quays shutters were dark while ferry-masters hauled goods into warehouses.
+- [[The Empty Stool]], towards the harbour side, posted for a performer while its house fiddler had a broken hand.
 
 

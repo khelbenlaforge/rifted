@@ -11,7 +11,7 @@ introduced: 2026-11-14
 secret: false
 state: alive
 created: 2026-11-14T09:40:00
-updated: 2026-11-23T00:12:00
+updated: 2026-12-26T18:30:00
 ---
 
 # Tobias Atticus Rockefeller
@@ -71,6 +71,8 @@ He wears [[Time Value]], the wristwatch he arrived with. At Level 3 it grants fo
 **Session 8—10 Nightal, Year 222 PA:** Arrived at the Guild with the others and was healed. His room was his childhood bedroom in a New York brownstone, with Central Park outside; he thought about his daughter. Woke hungover, dressed in his suit and walked out; his clothes turned back to what he arrived in as he left the pocket rooms. Offered to help [[Dessa Kestrel|Dessa]] with her accounts. Asked Dessa about jackal-headed creatures. At the [[The Deep Index|Deep Index]] searched the planar studies shelf (Investigation 15) and heard [[Tavian Wick|Tavian]]'s talk on souls and fiends. Fell at least three times on Slagrow's slag.
 
 **Session 9—10 Nightal, Year 222 PA:** Saw a new life with little holding him back and wanted something fun to do with it. Climbed down after [[Mike Kanbei|Mike]]. His Detect Magic found a general wash of magic in the long hall and his Investigation (22) read the panels at once; his pseudodragon counted the cog's ticks. Turned the wheel with Mike. The warden automaton hit him for 6 bludgeoning and 2 fire damage and held him when he failed a Strength save; with [[Gregory Yang|Gregory]] hauling on the rope above he rolled 19 on a second save and broke free, and his Dash carried him clear (the automaton's attack of opportunity missed). He lost his colour afterward and looked more like the changeling he was.
+
+**Session 10—10–11 Nightal, Year 222 PA:** Stayed topside during the second descent. Told [[Dessa Kestrel|Dessa]] he had lived long enough and it had seemed a sensible gamble. Felt close to disappointment that his gambles keep paying off; a cat bed for his pseudodragon had appeared in his room. The next morning he said he was sorry but it was his life, and offered to do her paperwork. Wrote out the Old Forge panel text for her and told her he could read the script. Went shopping in the blizzard, found most shops shut and took a level of exhaustion that clears only after ten days. At the Ferry Quays met [[Devindra]] at Jasper's Ferry Masters and took simple inventory and accounting work at 1 gp 3 sp for each tenday.
 
 ## Relationships
 
